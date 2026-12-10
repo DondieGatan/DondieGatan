@@ -13,7 +13,7 @@ Based in Dubai, UAE. Open to on-site, hybrid, or remote Software Engineer and Fu
 Every project below is deployed and has a short demo video on my [portfolio](https://dondiegatan.github.io/dondiegatan-portfolio/projects.html), plus a "how to try it" note in its README.
 
 **[Floss Clinic](https://github.com/DondieGatan/floss)** — [Live](https://floss-beta.vercel.app)
-A dental clinic platform with conflict-safe appointment booking enforced at the database level, mandatory two-factor authentication, and a RAG chatbot grounded in the clinic's own documents. 382 tests (268 backend, 114 frontend), CI on every push.
+A dental clinic platform with conflict-safe appointment booking enforced at the database level, mandatory two-factor authentication, and a RAG chatbot grounded in the clinic's own documents. 605 tests (446 backend, 159 frontend), CI on every push.
 `Python` `Flask` `SQLAlchemy` `React` `Vite` `sentence-transformers`
 
 **[Mori Matcha](https://github.com/DondieGatan/mori-matcha)** — [Live](https://mori-matcha-inky.vercel.app)
